@@ -1,0 +1,9 @@
+Simple Number Guessing Game 
+-System picks a random number and stores it in a variable for the duration of the program
+-User gets 5 guesses at the number the System choose
+-If they get it right the system tells them and ends the program
+-If they get it wrong the System tells them and lets them go again until they are out of guesses
+-After the 5th guess the System tells gives them a message to let them know the game is over. 
+
+
+
